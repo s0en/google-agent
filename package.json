@@ -1,0 +1,25 @@
+{
+  "name": "sea-website-discovery",
+  "version": "1.0.0",
+  "description": "Node.js script to discover high-potential small business websites in Southeast Asia",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "google-search",
+    "seo",
+    "website-discovery",
+    "southeast-asia"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
+
